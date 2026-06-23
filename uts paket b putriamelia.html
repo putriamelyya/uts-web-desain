@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RASA NUSANTARA FEST 2025 - UTS Web Desain 2 | Paket B</title>
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"/>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+/* BASE */
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(
+135deg,
+#0f0c0a 0%,
+#2c1b12 20%,
+#5b3821 50%,
+#8c6239 75%,
+#d4af37 100%
+);
+color:#1c1810;
+}
+
+/* HERO */
+.hero{
+background:
+linear-gradient(
+rgba(0,0,0,0.55),
+rgba(0,0,0,0.55)
+),
+url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80');
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+padding:100px 0;
+text-align:center;
+position:relative;
+overflow:hidden;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+width:400px;
+height:400px;
+background:#ffd54f;
+filter:blur(140px);
+opacity:.25;
+top:-120px;
+right:-120px;
+}
+
+.hero h1{
+font-size:3rem;
+font-weight:900;
+color:#fff;
+letter-spacing:2px;
+}
+
+.hero h1 span{
+color:#ffd54f;
+}
+
+.hero p{
+color:#f5e6c8;
+}
+
+/* SECTION */
+section{
+padding:70px 0;
+}
+
+/* LABEL */
+.soal-label{
+display:inline-block;
+background:linear-gradient(45deg,#e8a84e,#ffcc70);
+padding:6px 14px;
+border-radius:20px;
+font-weight:700;
+font-size:.75rem;
+margin-bottom:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+/* TITLE */
+.section-title{
+border-left:6px solid #ffd54f;
+padding-left:15px;
+font-weight:800;
+margin-bottom:25px;
+color:white;
+text-shadow:0 2px 5px rgba(0,0,0,.3);
+}
+
+/* BOOTH CARD */
+.booth-card{
+background:#fff;
+border-radius:16px;
+padding:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+height:100%;
+border:1px solid #eee;
+overflow:hidden;
+}
+
+.booth-card:hover{
+transform:translateY(-6px);
+box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
+
+.booth-img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.booth-card p{
+color:#7a6d5f;
+font-size:.85rem;
+}
+
+.origin-tag{
+display:inline-block;
+background:#fff3df;
+color:#c17f3a;
+padding:4px 10px;
+border-radius:20px;
+font-size:.75rem;
+}
+
+/* TABLE */
+.table{
+background:#fff;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* FORM */
+.card{
+border:none;
+border-radius:16px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* BUTTON */
+.btn-warning{
+background:linear-gradient(45deg,#e8a84e,#ffb347);
+border:none;
+font-weight:700;
+color:#1c1810;
+}
+
+/* TICKET */
+.ticket-card{
+background:#fff;
+border-radius:16px;
+padding:28px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.ticket-card:hover{
+transform:scale(1.04);
+}
+
+.ticket-card.featured{
+border:2px solid #e8a84e;
+background:linear-gradient(135deg,#fff8ec,#ffffff);
+}
+
+.price{
+font-size:2rem;
+font-weight:900;
+}
+
+/* CONTACT */
+.contact-card{
+background:#fff;
+border-radius:18px;
+padding:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+height:100%;
+border:1px solid #eee;
+}
+
+.contact-card:hover{
+transform:translateY(-6px);
+box-shadow:0 18px 40px rgba(0,0,0,.15);
+}
+
+.contact-icon{
+font-size:2rem;
+margin-bottom:10px;
+}
+
+.contact-title{
+font-weight:800;
+margin-bottom:5px;
+color:#1c1810;
+}
+
+.contact-text{
+color:#7a6d5f;
+font-size:.9rem;
+}
+
+/* FOOTER */
+footer{
+background:#1a1208;
+color:#f7d67a;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+.custom-navbar{
+background:rgba(92,64,51,0.55);
+backdrop-filter:blur(10px);
+box-shadow:0 2px 15px rgba(0,0,0,0.2);
+}
+
+.navbar-brand{
+font-weight:800;
+color:#ffd54f !important;
+}
+
+.nav-link{
+color:white !important;
+font-weight:600;
+margin-left:10px;
+}
+
+.nav-link:hover{
+color:#ffd54f !important;
+}
+
+.hero{
+padding-top:140px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+<div class="container">
+
+<a class="navbar-brand" href="#home">
+🍽️ Rasa Nusantara
+</a>
+
+<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ml-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#booth">Booth</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#jadwal">Jadwal</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#pesan">Tiket</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#harga">Harga</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#kontak">Kontak</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+<div class="container">
+<h1>■ RASA <span>NUSANTARA</span> FEST 2025</h1>
+<p>Satu Tempat, Ratusan Cita Rasa dari Seluruh Penjuru Indonesia</p>
+<p><strong style="color:#ffd54f;">■ 22–24 Agustus 2025</strong> &nbsp;|&nbsp;
+<strong style="color:#ffd54f;">■ Lapangan Gasibu, Bandung</strong></p>
+</div>
+</div>
+
+<!-- BOOTH -->
+<section id="booth">
+<div class="container">
+<span class="soal-label">Soal 1 — Grid Bootstrap</span>
+<h2 class="section-title">Booth Kuliner Unggulan</h2>
+
+<div class="row">
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="booth-card">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS7M8Q8O_OYFq8SdK0lL8nWYWRHQI78Oykn-mG049PiPpTcTq1CHn-6vU&s=10"
+class="booth-img">
+
+<h5>Mie Aceh Pak Doel</h5>
+<p>Mie tebal dengan kuah rempah khas Aceh, tersedia pilihan goreng dan kuah</p>
+<span class="origin-tag">Aceh</span>
+
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="booth-card">
+
+<img src="https://wiratech.co.id/wp-content/uploads/2019/02/bumbu-sate-madura.jpg"
+class="booth-img">
+
+<h5>Sate Madura Hj. Siti</h5>
+<p>Sate ayam dan kambing dengan bumbu kacang legendaris turun-temurun</p>
+<span class="origin-tag">Madura</span>
+
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="booth-card">
+
+<img src="https://thegourmandiseschool.com/wp-content/uploads/2025/05/rendang-spicy-and-tender-indonesian-beef-bowl_59519610-500x375.jpg"
+class="booth-img">
+
+<h5>Rendang Bu Minah</h5>
+<p>Rendang sapi kering dimasak 8 jam dengan 40 jenis rempah pilihan</p>
+<span class="origin-tag">Padang</span>
+
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="booth-card">
+
+<img src="https://www.dapurkintamani.com/wp-content/uploads/2021/01/ayam-betutu.webp"
+class="booth-img">
+
+<h5>Ayam Betutu Bali</h5>
+<p>Ayam kampung dibalur bumbu base genep dan dipanggang dalam pelepah pisang</p>
+<span class="origin-tag">Bali</span>
+
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="booth-card">
+
+<img src="https://qr.ptsuparmatbk.com/blog/wp-content/uploads/2025/07/pallubasa.jpeg"
+class="booth-img">
+
+<h5>Pallu Basa Makassar</h5>
+<p>Sop berkuah kental dengan isi jeroan sapi dan serundeng kelapa gurih</p>
+<span class="origin-tag">Makassar</span>
+
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="booth-card">
+
+<img src="https://hock.id/cdn/shop/articles/Lapis_Surabaya_Resep_Hock_Hero_853x.jpg?v=1605899973"
+class="booth-img">
+
+<h5>Kue Lapis Surabaya</h5>
+<p>Kue lapis legit tiga lapis dengan butter premium</p>
+<span class="origin-tag">Surabaya</span>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- JADWAL -->
+<section id="jadwal">
+<div class="container">
+<span class="soal-label">Soal 2 — Tabel Bootstrap</span>
+<h2 class="section-title">Jadwal Acara Festival</h2>
+
+<div class="table-responsive">
+<table class="table table-bordered table-striped table-hover">
+<thead class="thead-dark">
+<tr>
+<th>Hari</th>
+<th>Waktu</th>
+<th>Acara</th>
+<th>Deskripsi</th>
+<th>Panggung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hari 1 (22 Agt)</td>
+<td>10.00 – 12.00</td>
+<td>Cooking Demo</td>
+<td>Demo memasak rendang bersama Chef Vindex</td>
+<td>Main Stage</td>
+</tr>
+<tr>
+<td>Hari 1 (22 Agt)</td>
+<td>14.00 – 16.00</td>
+<td>Lomba Makan Pedas</td>
+<td>Kompetisi makan sambal terpedas se-Bandung</td>
+<td>Arena B</td>
+</tr>
+<tr>
+<td>Hari 2 (23 Agt)</td>
+<td>09.00 – 11.00</td>
+<td>Workshop Barista</td>
+<td>Belajar latte art dari barista nasional</td>
+<td>Arena B</td>
+</tr>
+<tr>
+<td>Hari 2 (23 Agt)</td>
+<td>15.00 – 18.00</td>
+<td>Food Truck Parade</td>
+<td>Parade 20 food truck terbaik dari Jawa Barat</td>
+<td>Main Stage</td>
+</tr>
+<tr>
+<td>Hari 3 (24 Agt)</td>
+<td>10.00 – 13.00</td>
+<td>Lomba Masak</td>
+<td>Kompetisi memasak dengan bahan lokal nusantara</td>
+<td>Main Stage</td>
+</tr>
+<tr>
+<td>Hari 3 (24 Agt)</td>
+<td>16.00 – 19.00</td>
+<td>Closing Ceremony</td>
+<td>Pengumuman pemenang + makan malam bersama</td>
+<td>Main Stage</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</div>
+</section>
+
+<!-- FORM -->
+<section id="pesan">
+<div class="container">
+<span class="soal-label">Soal 3 — Form Bootstrap</span>
+<h2 class="section-title">Pesan Tiket</h2>
+
+<div class="row justify-content-center">
+<div class="col-md-8">
+<div class="card p-4">
+
+<div class="form-row">
+<div class="form-group col-md-6">
+<label>Nama Lengkap</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="form-group col-md-6">
+<label>Email</label>
+<input type="email" class="form-control">
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group col-md-6">
+<label>Nomor Telepon</label>
+<input type="tel" class="form-control">
+</div>
+
+<div class="form-group col-md-6">
+<label>Jenis Tiket</label>
+<select class="form-control">
+<option>Harian</option>
+<option>Festival Pass</option>
+<option>VIP Pass</option>
+</select>
+</div>
+</div>
+
+<div class="form-group">
+<label>Jumlah Tiket</label>
+<input type="number" class="form-control" min="1" max="10" value="1">
+
+<div class="alert alert-warning mt-2 mb-0 py-2">
+⚠️ Maksimal pembelian 10 tiket per transaksi.
+</div>
+</div>
+
+<div class="form-check mb-3">
+<input type="checkbox" class="form-check-input">
+<label class="form-check-label">Saya setuju syarat & ketentuan</label>
+</div>
+
+<a href="#home" class="btn btn-warning btn-block">
+Pesan Tiket Sekarang
+</a>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- HARGA -->
+<section id="harga">
+<div class="container">
+
+<span class="soal-label">Soal 4 — Wireframe</span>
+<h2 class="section-title">Harga Tiket Masuk</h2>
+
+<div class="row">
+
+<!-- HARIAN -->
+<div class="col-md-4 mb-4">
+<div class="ticket-card text-center">
+
+<h5>Harian</h5>
+
+<div class="price">Rp 45.000</div>
+<small>per orang</small>
+
+<hr>
+
+<p>✓ Akses semua booth 1 hari</p>
+<p>✓ 1 kupon minuman</p>
+<p>✓ Akses panggung umum</p>
+
+<a href="#pesan" class="btn btn-warning btn-block">
+Beli Tiket
+</a>
+
+</div>
+</div>
+
+<!-- FESTIVAL PASS -->
+<div class="col-md-4 mb-4">
+<div class="ticket-card featured text-center">
+
+<h5>Festival Pass</h5>
+
+<div class="price">Rp 99.000</div>
+<small>per orang</small>
+
+<hr>
+
+<p>✓ Akses penuh 3 hari</p>
+<p>✓ 3 kupon + 1 makanan</p>
+<p>✓ Priority line booth</p>
+<p>✓ Goodie bag eksklusif</p>
+
+<a href="#pesan" class="btn btn-warning btn-block">
+Beli Tiket
+</a>
+
+</div>
+</div>
+
+<!-- VIP PASS -->
+<div class="col-md-4 mb-4">
+<div class="ticket-card text-center">
+
+<h5>VIP Pass</h5>
+
+<div class="price">Rp 199.000</div>
+<small>per orang</small>
+
+<hr>
+
+<p>✓ Akses penuh + VIP lounge</p>
+<p>✓ Unlimited kupon</p>
+<p>✓ Cooking class eksklusif</p>
+<p>✓ Meet & greet chef</p>
+<p>✓ Parkir gratis 3 hari</p>
+
+<a href="#pesan" class="btn btn-warning btn-block">
+Beli Tiket
+</a>
+
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+<div class="container">
+<span class="soal-label">Soal 5 — Kreativitas</span>
+<h2 class="section-title">Hubungi Panitia</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="contact-card">
+<div class="contact-icon">📍</div>
+<div class="contact-title">Alamat</div>
+<div class="contact-text">Lapangan Gasibu, Bandung</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="contact-card">
+<div class="contact-icon">📧</div>
+<div class="contact-title">Email</div>
+<div class="contact-text">info@rasanusantara.id</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="contact-card">
+<div class="contact-icon">📞</div>
+<div class="contact-title">Telepon</div>
+<div class="contact-text">0812-3144-5211</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="contact-card">
+<div class="contact-icon">📷</div>
+<div class="contact-title">Instagram</div>
+<div class="contact-text">@rasanusantara.fest</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="contact-card">
+<div class="contact-icon">🎵</div>
+<div class="contact-title">TikTok</div>
+<div class="contact-text">@rasanusantarafest</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="contact-card">
+<div class="contact-icon">▶️</div>
+<div class="contact-title">YouTube</div>
+<div class="contact-text">Rasa Nusantara Fest</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>RASA NUSANTARA FEST 2025 &copy; Hak Cipta Dilindungi | UTS Web Desain 2 — Paket B</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
